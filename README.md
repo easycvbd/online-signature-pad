@@ -1,48 +1,37 @@
-# ✍️ Online Signature Pad — Easy CV BD | অনলাইন স্বাক্ষর প্যাড
+# স্বাক্ষর তৈরি করুন অনলাইনে — Digital Signature Pad Bangladesh 300×80
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+সরকারি চাকরির online আবেদনে স্বাক্ষর লাগে নির্দিষ্ট **300×80 pixel** মাপে, 60KB-এর মধ্যে। Easy CV BD-এর **signature pad**-এ মাউস বা আঙুল দিয়ে স্বাক্ষর এঁকেই ঠিক সেই মাপে download করা যায় — আবার কাগজে আঁকা স্বাক্ষরের ছবি upload করে background মুছেও নেওয়া যায়।
 
-**Draw and download your digital signature online** with the Easy CV BD signature pad — for Bangladesh govt job, bank and application forms. Use only your own signature.
+👉 **[স্বাক্ষর তৈরি করুন](https://easycvbd.com/tools/signature-pad.php)**
 
-**Easy CV BD স্বাক্ষর প্যাড দিয়ে অনলাইনে ডিজিটাল স্বাক্ষর এঁকে ডাউনলোড করুন** — বাংলাদেশের সরকারি চাকরি, ব্যাংক ও আবেদন ফরমের জন্য। শুধু নিজের স্বাক্ষর ব্যবহার করুন।
+## দুইভাবে স্বাক্ষর তৈরি
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **প্যাডে আঁকুন** — mouse বা mobile touch দিয়ে সরাসরি স্বাক্ষর আঁকা যায়; কালির রঙ বদলানো ও এক স্ট্রোক পিছনে ফেরা (undo) যায়
+- **ছবি থেকে তৈরি** — কাগজে আঁকা স্বাক্ষরের ছবি upload করলে AI background মুছে transparent স্বাক্ষর বানিয়ে দেয়
 
-## 🔗 Links / লিংক
+## সঠিক মাপে output
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/signature-pad.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- **300×80 pixel** — টেলিটকসহ সরকারি ফর্মের স্ট্যান্ডার্ড মাপ
+- **60KB-এর মধ্যে** — স্মার্ট কম্প্রেশনে ফাইল সাইজ সীমার ভেতরে থাকে
+- **JPG, PNG ও PDF** — ফর্মের শর্ত অনুযায়ী তিন ফরম্যাটেই download, সরাসরি share-ও করা যায়
+- **A4 preview** — print করলে স্বাক্ষর কেমন দেখাবে তা আগেই দেখা যায়
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে ব্যবহার করবেন
 
-| English | বাংলা |
-|---|---|
-| Draw signature with mouse/touch | মাউস/টাচ দিয়ে স্বাক্ষর আঁকা |
-| Govt job, bank & application forms | সরকারি চাকরি, ব্যাংক ও আবেদন ফরম |
-| Download-ready signature image | ডাউনলোড-রেডি স্বাক্ষর ছবি |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. প্যাডে স্বাক্ষর আঁকুন অথবা কাগজের স্বাক্ষরের ছবি upload করুন।
+2. রঙ ও মাপ যাচাই করে preview দেখুন।
+3. **Download** করে আবেদন ফর্মে upload করুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+শুধু নিজের স্বাক্ষর ব্যবহার করুন।
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. ✍️ Draw your signature on the pad. / প্যাডে স্বাক্ষর আঁকুন।
-3. 📥 Download and upload to form. / ডাউনলোড করে ফরমে আপলোড করুন।
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**মোবাইলে আঙুল দিয়ে হবে?**
+হ্যাঁ, touch দিয়ে আঁকা যায়; বড় স্ক্রিনে আঁকলে স্বাক্ষর বেশি স্বাভাবিক হয়।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**আবেদনের ছবিও লাগবে?**
+[Govt Photo Resizer](https://easycvbd.com/tools/government-300x300-crop.php) দিয়ে 300×300 ছবি তৈরি করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`online signature pad` · `digital signature maker bangladesh` · `অনলাইন স্বাক্ষর প্যাড` · `ডিজিটাল স্বাক্ষর` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Mobile touch? | মোবাইল টাচ হবে কি? | ✅ Yes, draw with finger. / হ্যাঁ, আঙুল দিয়ে আঁকুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — স্বাক্ষর প্যাড, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
